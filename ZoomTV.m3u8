@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=2700000
+https://dai.google.com/linear/hls/pb/event/JCAm25qkRXiKcK1AJMlvKQ/stream/8cffd760-2391-45f7-a8d4-8d6784a9e558:TPE/variant/b747bf7f16eca8387cf3b154486dd818/bandwidth/1628000.m3u8
